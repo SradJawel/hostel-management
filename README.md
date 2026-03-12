@@ -114,7 +114,3 @@ Now tenants can pay online!
 - Edit the `admin_password` field
 
 ---
-
-## 📞 Support
-
-Made with ❤️ for your dad's hostel business!
