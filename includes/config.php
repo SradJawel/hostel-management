@@ -8,10 +8,10 @@ if (session_status() === PHP_SESSION_NONE) {
 }
 
 // Database configuration
-define('DB_HOST', 'sql202.yzz.me');
-define('DB_NAME', 'yzzme_41015758_hostel');
-define('DB_USER', 'yzzme_41015758');
-define('DB_PASS', 'YXnuJpyTIvMo');
+define('DB_HOST', '');
+define('DB_NAME', '');
+define('DB_USER', '');
+define('DB_PASS', '');
 
 // Base URL - auto-detect the base path
 function getBaseUrl() {
